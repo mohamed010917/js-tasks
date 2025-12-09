@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>One</title>
+    <link rel="stylesheet" href="index.css">
+    <script defer src="one.js"></script>
+</head>
+<body>
+     <a href="index.html">Go To tsk 2</a>
+     <form action="">
+        <caption>Add student</caption>
+        <div class="error" id="formerror"></div>
+        <div>
+            <label for="name">Name</label>
+            <input required type="text" id="name" >
+        </div>
+        <div>
+            <label for="gread">Gread</label>
+            <input required type="number" max="100" min="0" name="gread" id="gread">
+        </div>
+        <div class="radio">
+            <div>
+                <label for="os">os</label>
+                <input required type="radio" name="department" id="os" value="os" >
+            </div>
+            <div>
+                <label for="ai">Ai</label>
+                <input required type="radio" name="department" id="ai" value="ai" >
+            </div>
+            <div>
+                <label for="pd">pd</label>
+                <input required type="radio" name="department" id="pd" value="pd" >
+            </div>
+        </div>
+        <button id="added">Add</button>
+    </form>
+     <div class="action">
+
+         <select name="filter" id="filter">
+            <option value="1">all</option>
+            <option value="2">fail</option>
+            <option value="3">pass</option>
+         </select>
+         <select name="sort" id="sort">
+            <option value="all">All</option>
+            <option value="name ">name</option>
+            <option value="gread">gread</option>
+         </select>
+     </div>
+     <table>
+        <thead>
+            <tr>
+               
+                <th>name</th>
+                <th>gread</th>
+                <th>track</th>
+                <th>action</th>
+            </tr>
+        </thead>
+        <tbody>
+
+        </tbody>
+     </table>
+
+</body>
+</html>
